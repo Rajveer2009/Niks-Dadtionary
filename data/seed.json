@@ -1,0 +1,12 @@
+[
+  { "id": 9667, "name": "Grill Sergeant Gary", "hot": 6, "cool": 7, "father_energy": 10, "rizz": 5, "category": "dad", "date_added": "2026-11-23T18:04:00.000Z" },
+  { "id": 9668, "name": "Cargo Shorts Carl", "hot": 4, "cool": 5, "father_energy": 9, "rizz": 3, "category": "dad", "date_added": "2026-11-24T09:12:00.000Z" },
+  { "id": 9669, "name": "Silver Fox Steve", "hot": 9, "cool": 8, "father_energy": 6, "rizz": 9, "category": "daddy", "date_added": "2026-11-24T20:45:00.000Z" },
+  { "id": 9670, "name": "Yacht Week Yusuf", "hot": 8, "cool": 7, "father_energy": 3, "rizz": 8, "category": "sugar", "date_added": "2026-11-25T14:30:00.000Z" },
+  { "id": 9671, "name": "Lawn Mower Larry", "hot": 3, "cool": 4, "father_energy": 9, "rizz": 2, "category": "dad", "date_added": "2026-11-26T07:55:00.000Z" },
+  { "id": 9672, "name": "Leather Jacket Leo", "hot": 8, "cool": 9, "father_energy": 5, "rizz": 8, "category": "daddy", "date_added": "2026-11-27T22:10:00.000Z" },
+  { "id": 9673, "name": "Thermostat Tom", "hot": 5, "cool": 3, "father_energy": 10, "rizz": 4, "category": "dad", "date_added": "2026-11-28T16:20:00.000Z" },
+  { "id": 9674, "name": "Black Card Bruce", "hot": 7, "cool": 8, "father_energy": 4, "rizz": 7, "category": "sugar", "date_added": "2026-11-29T11:00:00.000Z" },
+  { "id": 9675, "name": "Hot Dad", "hot": 10, "cool": 6, "father_energy": 7, "rizz": 8, "category": "daddy", "date_added": "2026-11-30T19:30:00.000Z" },
+  { "id": 9676, "name": "Cool Dad", "hot": 6, "cool": 10, "father_energy": 8, "rizz": 7, "category": "dad", "date_added": "2026-12-01T21:15:00.000Z" }
+]
